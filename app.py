@@ -6,6 +6,8 @@ from openai import OpenAI
 import pdf2image
 import pytesseract
 
+import utils.transport
+import utils.session
 load_dotenv()
 
 client = OpenAI(
